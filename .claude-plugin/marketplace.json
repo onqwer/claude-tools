@@ -16,8 +16,8 @@
     {
       "name": "app-team",
       "source": "./plugins/app-team",
-      "description": "앱 개발팀: 앱분석리더(Claude, REA 분석) + Gemini(PAL MCP, 구현안·피드백)",
-      "version": "1.0.3"
+      "description": "앱 개발팀: 팀장 앱분석리더(Claude, REA 분석·결정) + Gemini(PAL MCP, 단순 업무)",
+      "version": "1.0.4"
     }
   ]
 }

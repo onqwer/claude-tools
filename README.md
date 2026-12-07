@@ -7,7 +7,7 @@
 | 플러그인 | 내용 |
 |---|---|
 | `work-agents` | 에이전트 3개 — 분석가 · 회계사 · 반대론자 |
-| `app-team` | 앱 개발팀 — 앱분석리더(Claude)가 REA로 분석·지시, Gemini가 구현안·피드백. `/app-team` 으로 시작 |
+| `app-team` | 앱 개발팀 — 팀장 앱분석리더(Claude)가 REA로 분석하고 Gemini에게 단순 업무 지시, 채택은 팀장이 결정. `/app-team` 으로 시작 |
 
 ## app-team 준비 (노트북마다)
 
