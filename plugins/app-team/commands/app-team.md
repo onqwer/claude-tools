@@ -1,6 +1,6 @@
 ---
 description: 앱 개발팀 시작 — 앱분석리더(Claude)가 REA로 분석하고 Gemini에게 구현을 맡겨 검토·반영
-argument-hint: <분석 대상 경로> <만들 기능> [Gemini 모델]
+argument-hint: <분석 대상 경로> <만들 기능> [Gemini 모델, 기본 gemini-3.8-flash]
 ---
 
 앱분석리더 에이전트에게 다음 작업을 맡겨라.

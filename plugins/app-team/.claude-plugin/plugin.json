@@ -1,6 +1,6 @@
 {
   "name": "app-team",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "앱 개발팀: 앱분석리더(Claude)가 REA로 분석·지시하고 Gemini(PAL MCP)가 구현안과 피드백을 냄. /app-team 으로 시작",
   "author": {
     "name": "onqwer"
