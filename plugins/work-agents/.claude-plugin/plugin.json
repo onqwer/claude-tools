@@ -1,0 +1,8 @@
+{
+  "name": "work-agents",
+  "version": "1.0.0",
+  "description": "업무용 에이전트: 분석가(데이터·재무 수치 분석) · 회계사(회계 처리·기준 검토) · 반대론자(결론 검증·반론)",
+  "author": {
+    "name": "onqwer"
+  }
+}

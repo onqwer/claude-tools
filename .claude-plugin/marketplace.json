@@ -1,0 +1,17 @@
+{
+  "name": "onqwer-tools",
+  "owner": {
+    "name": "onqwer"
+  },
+  "metadata": {
+    "description": "개인 Claude Code 플러그인 모음"
+  },
+  "plugins": [
+    {
+      "name": "work-agents",
+      "source": "./plugins/work-agents",
+      "description": "업무용 에이전트: 분석가 · 회계사 · 반대론자",
+      "version": "1.0.0"
+    }
+  ]
+}
