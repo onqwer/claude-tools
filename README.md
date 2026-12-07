@@ -7,6 +7,27 @@
 | 플러그인 | 내용 |
 |---|---|
 | `work-agents` | 에이전트 3개 — 분석가 · 회계사 · 반대론자 |
+| `app-team` | 앱 개발팀 — 앱분석리더(Claude)가 REA로 분석·지시, Gemini가 구현안·피드백. `/app-team` 으로 시작 |
+
+## app-team 준비 (노트북마다)
+
+`app-team` 은 MCP 서버 두 개가 있어야 동작합니다. 플러그인에는 들어 있지 않으니 따로 설치합니다.
+
+1. **REA** (분석 도구, https://github.com/morluto/rea)
+   - 신뢰하는 폴더에서 `npx rea-agents setup` → Claude Code 선택 → Claude Code 재시작
+   - 분석 대상에 따라 Ghidra(JDK 필요) 같은 분석 엔진이 필요합니다
+2. **PAL** (Gemini 호출)
+   - Gemini API 키가 설정된 PAL MCP 서버
+
+설치 후:
+
+```
+/plugin install app-team@onqwer-tools
+/app-team C:\경로\분석할앱 "만들 기능 설명"
+```
+
+팀 진행 기록은 프로젝트의 `docs/team/<작업명>/` (지시서 `01-brief.md`, 근거 `evidence/`, 라운드 기록 `log.md`)에 남습니다.
+Gemini로 보내는 파일은 외부 서비스로 전송되므로, 비밀값·개인정보·기밀 파일은 보내지 않도록 리더에게 규칙을 넣어 두었습니다.
 
 ## 새 노트북에 설치 (한 번만)
 
@@ -15,6 +36,7 @@ Claude Code에서:
 ```
 /plugin marketplace add onqwer/claude-tools
 /plugin install work-agents@onqwer-tools
+/plugin install app-team@onqwer-tools
 ```
 
 비공개 저장소라서 그 노트북의 git이 GitHub에 로그인되어 있어야 합니다
