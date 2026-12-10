@@ -11,13 +11,13 @@
       "name": "work-agents",
       "source": "./plugins/work-agents",
       "description": "업무용 에이전트: 분석가 · 회계사 · 반대론자",
-      "version": "1.0.0"
+      "version": "1.2.0"
     },
     {
       "name": "app-team",
       "source": "./plugins/app-team",
       "description": "앱 개발팀: 팀장 앱분석리더(Claude, REA 분석·결정) + Gemini(PAL MCP, 단순 업무)",
-      "version": "1.0.4"
+      "version": "1.0.5"
     }
   ]
 }

@@ -6,7 +6,7 @@
 
 | 플러그인 | 내용 |
 |---|---|
-| `work-agents` | 에이전트 3개 — 분석가 · 회계사 · 반대론자 |
+| `work-agents` | 에이전트 4개 — 분석가 · 회계사 · 반대론자 · 디자인검토 |
 | `app-team` | 앱 개발팀 — 팀장 앱분석리더(Claude)가 REA로 분석하고 Gemini에게 단순 업무 지시, 채택은 팀장이 결정. `/app-team` 으로 시작 |
 
 ## app-team 준비 (노트북마다)
@@ -58,3 +58,24 @@ Claude Code에서:
 - 에이전트: `plugins/work-agents/agents/새이름.md` (맨 위에 `name`, `description`, `tools`)
 - 스킬: `plugins/work-agents/skills/스킬이름/SKILL.md`
 - 명령어: `plugins/work-agents/commands/명령어.md`
+
+## 전역 설정 동기화 (`config/`)
+
+모든 PC에 같은 전역 규칙과 사용자 정의 에이전트를 쓰기 위한 폴더입니다.
+
+| 파일 | 내용 |
+|---|---|
+| `config/CLAUDE.md` | 전역 규칙 → `~/.claude/CLAUDE.md`. 맨 위 **0번 최우선 규칙**(이해한 근거로 일하고 그대로 말한다)이 모든 업무에 우선 |
+| `config/agents/*.md` | 사용자 정의 에이전트 → `~/.claude/agents/`. 각 에이전트에 같은 최우선 규칙 요약이 들어 있음 |
+| `config/install.ps1` | 저장소 → 이 PC 설치 (기존 파일은 `~/.claude/backups/config-<시각>/`에 백업) |
+| `config/collect.ps1` | 이 PC에서 고친 규칙·에이전트 → 저장소로 가져오기 |
+
+다른 PC에서:
+
+```
+git clone https://github.com/onqwer/claude-tools.git
+powershell -ExecutionPolicy Bypass -File claude-tools\config\install.ps1
+```
+
+규칙을 고친 PC에서: `collect.ps1` → `git diff` 확인 → 커밋·푸시. 다른 PC는 `git pull` 후 `install.ps1`. 새 세션부터 적용됩니다.
+이 저장소는 공개이므로 규칙·에이전트에 비밀값·개인정보·비공개 프로젝트 내용을 넣지 않습니다.
